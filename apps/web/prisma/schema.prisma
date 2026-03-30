@@ -1,0 +1,39 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model SearchLog {
+  id          String   @id @default(cuid())
+  origin      String
+  destination String
+  date        DateTime
+  cabin       String?
+  preferences String[] // seat preference tags
+  resultCount Int
+  createdAt   DateTime @default(now())
+}
+
+model HandoffEvent {
+  id       String  @id @default(cuid())
+  flightId String
+  seatId   String?
+  action   String  // 'validate', 'click', 'return'
+  metadata Json?
+  createdAt DateTime @default(now())
+}
+
+model CacheRow {
+  id        String   @id @default(cuid())
+  key       String   @unique
+  data      Json
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+}

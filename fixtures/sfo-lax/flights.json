@@ -1,0 +1,44 @@
+[
+  {
+    "flightId": "UA-SFO-LAX-001",
+    "airline": "United Airlines",
+    "flightNumber": "UA 1234",
+    "origin": "SFO",
+    "destination": "LAX",
+    "departure": "2026-04-01T07:00:00-07:00",
+    "arrival": "2026-04-01T08:23:00-07:00",
+    "duration": 83,
+    "price": 149,
+    "currency": "USD",
+    "cabinClass": "economy",
+    "aircraft": "Boeing 737-800"
+  },
+  {
+    "flightId": "DL-SFO-LAX-002",
+    "airline": "Delta Air Lines",
+    "flightNumber": "DL 5678",
+    "origin": "SFO",
+    "destination": "LAX",
+    "departure": "2026-04-01T10:30:00-07:00",
+    "arrival": "2026-04-01T11:55:00-07:00",
+    "duration": 85,
+    "price": 179,
+    "currency": "USD",
+    "cabinClass": "economy",
+    "aircraft": "Airbus A320"
+  },
+  {
+    "flightId": "AA-SFO-LAX-003",
+    "airline": "American Airlines",
+    "flightNumber": "AA 9012",
+    "origin": "SFO",
+    "destination": "LAX",
+    "departure": "2026-04-01T14:15:00-07:00",
+    "arrival": "2026-04-01T15:38:00-07:00",
+    "duration": 83,
+    "price": 129,
+    "currency": "USD",
+    "cabinClass": "economy",
+    "aircraft": "Boeing 737-MAX 8"
+  }
+]
